@@ -12,3 +12,6 @@
 *.cb2
 .*.lb
 *.synctex.gz
+
+# I don't know? Mac stuff?
+*.DS_Store
